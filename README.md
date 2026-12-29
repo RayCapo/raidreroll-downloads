@@ -1,2 +1,2 @@
-# raidbot-downloads
-Installers for RaidBot
+# raidreroll-downloads
+Installers for RaidReroll
